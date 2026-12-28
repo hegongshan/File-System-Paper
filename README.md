@@ -265,6 +265,8 @@
 
 [2026 NSDI] **FalconFS: Distributed File System for Large-Scale Deep Learning Pipeline**. [[PDF](https://arxiv.org/pdf/2507.10367)] [[Code](https://github.com/falcon-infra/falconfs)]
 
+[2027 FAST] **3FS: A High-Bandwidth Distributed File System for AI Infrastructure**. [[PDF](https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf)] [[Code](https://github.com/deepseek-ai/3FS)]
+
 ### Data Management
 
 [2024 FAST] **Combining Buffered I/O and Direct I/O in Distributed File Systems**. [[PDF](https://www.usenix.org/system/files/fast24-qian.pdf)] [[Slides](https://www.usenix.org/system/files/fast24_slides-qian.pdf)] [[Code](https://github.com/DDN-JGU-collab/AutoIO_FAST24_AD)]
